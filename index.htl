@@ -1,0 +1,14 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="card">
+        <h1>For My Special Someone 💖</h1>
+        <p>You are the most beautiful code in my life.</p>
+        <div class="heart"></div>
+    </div>
+</body>
+</html>
+  
